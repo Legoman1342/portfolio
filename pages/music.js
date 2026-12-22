@@ -2,7 +2,7 @@ import Head from 'next/head'
 import Image from 'next/image'
 import styles from '../styles/Home.module.css'
 
-import Navbar from "./module_top_bar.js"
+import Navbar from "../src/top_bar.js"
 
 export default function Home() {
   return (
