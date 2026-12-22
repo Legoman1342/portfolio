@@ -1,9 +1,8 @@
 import Head from 'next/head'
 import Image from 'next/image'
 import styles from '../styles/Home.module.css'
-import Link from "next/link";
 
-import Navbar from "./module_navbar.js"
+import TopBar from "./module_top_bar.js"
 
 
 export default function Home() {
@@ -11,20 +10,19 @@ export default function Home() {
     <div className={styles.container}>
       <Head>
         <title>Lex Johnson</title>
-        <meta name="description" content="Lex Johnson's portfolio website" />
-        <link rel="icon" href="/favicon.ico" />
+        <meta name="description" content="Lex Johnson's portfolio website"/>
+        <link rel="icon" href="/favicon.ico"/>
       </Head>
 
       <main className={styles.main}>
-        <Navbar />
+        <TopBar/>
 
         <h1 className={styles.title}>
           Lex Johnson
         </h1>
 
         <p className={styles.description}>
-          Get started by editing{' '}
-          <code className={styles.code}>pages/index.js</code>
+          Ignore all the junk below this, it's just the Next.js starter site
         </p>
 
         <div className={styles.grid}>
