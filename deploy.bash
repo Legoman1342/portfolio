@@ -11,5 +11,5 @@ mkdir contact
 mv contact.html contact/index.html
 
 echo "Copying new files..."
-cp -r ./* /run/user/1000/gvfs/sftp:host=mail.datdec.com,user=lex/home/lex/lex.datdec.com/ROOT
+rsync -a ./ lex@mail.datdec.com:/home/lex/lex.datdec.com/ROOT/
 echo "Done!"
